@@ -1,16 +1,27 @@
-## Hi there 👋
+# Hi, I'm Ogechukwu Edeh 👋
 
-<!--
-**Ogechukwuedeh/Ogechukwuedeh** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a Statistics graduate and Data Analyst interested in using data to understand problems and support better business decisions.
 
-Here are some ideas to get you started:
+### Technical Skills
+- Microsoft Excel
+- SQL
+- Power BI
+- Python
+- SPSS
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Areas of Interest
+- Data Analysis
+- Business Intelligence
+- Data Visualization
+- Statistical Analysis
+- Business Reporting
+
+### Featured Projects
+- Global Superstore Sales and Profit Analysis
+- HR Analytics
+- Customer Segmentation Analysis
+- Customer Satisfaction Analysis
+
+### Connect with me
+- LinkedIn: https://linkedin.com/in/ogechukwu-edeh
+- GitHub: https://github.com/Ogechukwuedeh

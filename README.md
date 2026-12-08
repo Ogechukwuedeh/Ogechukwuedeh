@@ -1,4 +1,4 @@
-# Hi, I'm Ogechukwu Edeh 👋
+# Hi, I'm Ogechukwu Edeh
 
 I'm a Statistics graduate and Data Analyst interested in using data to understand problems and support better business decisions.
 
@@ -25,13 +25,16 @@ I'm a Statistics graduate and Data Analyst interested in using data to understan
 ### Featured Projects
 
 **Profitability and Sales Performance Analysis - Global Superstore**
+
 An end-to-end data analytics project using Excel, MySQL and Power BI to examine sales performance, identify profit challenges and recommend business improvements.
 
 [View Project](https://github.com/Ogechukwuedeh/Profitability-and-Sales-Performance-Analysis)
  
-- HR Analytics
-- Customer Segmentation Analysis
-- Customer Satisfaction Analysis
+**HR Analytics**
+
+**Customer Segmentation Analysis**
+
+**Customer Satisfaction Analysis**
 
 ---
 

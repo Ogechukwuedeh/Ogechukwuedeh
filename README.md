@@ -24,16 +24,16 @@ I'm a Statistics graduate and Data Analyst interested in using data to understan
 
 ### Featured Projects
 
-- **Profitability and Sales Performance Analysis - Global Superstore**
+**Profitability and Sales Performance Analysis - Global Superstore**
 
 An end-to-end data analytics project using Excel, MySQL and Power BI to examine sales performance, identify profit challenges and recommend business improvements.
 [View Project](https://github.com/Ogechukwuedeh/Profitability-and-Sales-Performance-Analysis)
  
-- **HR Analytics**
+**HR Analytics**
 
-- **Customer Segmentation Analysis**
+**Customer Segmentation Analysis**
 
-- **Customer Satisfaction Analysis**
+**Customer Satisfaction Analysis**
 
 ---
 
